@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "809899356808",
+    "project_id": "ataguvende",
+    "storage_bucket": "ataguvende.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:809899356808:android:52def02016c8b25257253d",
+        "android_client_info": {
+          "package_name": "com.ataguvende"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAxSuoHc0Gewg9FMd81dM1GOMSmTj-KGdI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
